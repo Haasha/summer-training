@@ -16,6 +16,7 @@ patients = [
 def total_patients(patient_records):
     """Return the total number of patients."""
     # TODO: Implement this function.
+    print("ABC")
     pass
 
 
